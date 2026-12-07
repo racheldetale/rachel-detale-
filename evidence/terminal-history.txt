@@ -1,0 +1,4 @@
+    1  history | tail -n 30
+    2  history
+    3  history | grep -E "chmod|yossi|menu|ls"
+    4  history > evidence/terminal-history.txt
